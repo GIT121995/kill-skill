@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 188" role="img" aria-labelledby="title">
+  <title id="title">kill-skill — slice the S off SKILL to reveal KILL</title>
+  <style>
+    .ink{fill:#141619}.cut{fill:#e52226}
+    @media(prefers-color-scheme:dark){.ink{fill:#f5f7fa}.cut{fill:#ff4646}}
+  </style>
+  <defs>
+    <mask id="split">
+      <path fill="white" d="M0 0H500V188H0Z"/>
+      <path stroke="black" stroke-width="26" d="M19 166 161 24"/>
+    </mask>
+  </defs>
+  <g class="ink">
+    <path opacity=".56" mask="url(#split)" d="M136 68H99C99 60 94 56 85 56C77 56 73 59 73 64C73 79 137 68 137 111C137 139 114 152 83 152C52 152 30 139 30 112H68C69 121 75 125 85 125C94 125 99 122 99 117C99 101 35 112 35 68C35 44 55 30 86 30C115 30 135 43 136 68Z"/>
+    <path d="M150 33H188V77L221 33H266L221 87L268 149H221L188 102V149H150Z"/>
+    <path d="M272 33H310V149H272ZM321 33H359V117H400V149H321ZM410 33H448V117H489V149H410Z"/>
+  </g>
+  <g class="cut" transform="translate(19 166) rotate(-45)">
+    <path d="M0 6Q20 -7 58 -7H119V6Z"/>
+    <path fill-rule="evenodd" d="M124 -9H208Q216 -9 216 -1V1Q216 9 208 9H124ZM192 0a4 4 0 1 0 8 0 4 4 0 1 0 -8 0"/>
+  </g>
+</svg>

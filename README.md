@@ -1,23 +1,39 @@
-# kill-skill
+<p align="center">
+  <img src="assets/kill-skill.svg" width="330" alt="kill-skill">
+</p>
 
-模型在进步，哪些 Skill 该杀掉了？
+<p align="center"><strong>As models improve, which skills should we kill?</strong></p>
 
-As models improve, which skills should we kill?
+<p align="center"><b>English</b> · <a href="README.zh.md">简体中文</a></p>
 
-## 中文
+<p align="center">
+  <a href="SKILL.md"><img alt="SKILL.md: 470 bytes" src="https://img.shields.io/badge/SKILL.md-470_bytes-e52226?style=flat-square"></a>
+  <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-282b30?style=flat-square">
+  <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC--1.0-282b30?style=flat-square"></a>
+  <a href="https://github.com/GIT121995/kill-skill/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/GIT121995/kill-skill?style=flat-square&amp;label=stars&amp;color=282b30"></a>
+</p>
 
-把 [SKILL.md](SKILL.md) 放进个人技能目录下的 `kill-skill/` 文件夹，然后试试下面这句话。
+**kill-skill** reviews the rules you give an AI agent. It asks two questions.
 
-> 用 $kill-skill 审查我的学习技能。删掉哪些步骤能让我更早开始练习，又不会提前泄露答案？
+> What breaks if we remove it?<br>
+> What does it cost if we keep it?
 
-默认只读。也可以用它审查自己。
+## Try it
 
-## English
+Save [SKILL.md](SKILL.md) in a folder named `kill-skill` inside your agent’s skills directory. For Codex, use `~/.codex/skills/kill-skill/SKILL.md`.
 
-Save [SKILL.md](SKILL.md) in a `kill-skill/` folder inside your personal skills directory. Then try this prompt.
+Give your agent a skill to review and a task you care about.
 
 > Use $kill-skill to review my tutoring skill. Which steps could we cut so I can start practicing sooner without seeing the answers too early?
 
-Reviews are read-only by default. You can even ask it to review itself.
+## Keep, simplify, or kill?
 
-[MIT + NO CLAUDE · MITNC-1.0](LICENSE)
+| Rule in the tutoring skill | Verdict |
+| --- | --- |
+| Wait for my answer before showing the solution. | **Keep.** I need a chance to think. |
+| Explain ten terms before every exercise. | **Simplify.** Introduce each term when I need it. |
+| Call a retired quiz service before every lesson. | **Kill.** The call always fails. |
+
+Reviews are read-only by default. Test the change on a real task before you drop the rule.
+
+**Kill this skill too, if it deserves it.**
