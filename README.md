@@ -1,8 +1,8 @@
 # kill-skill
 
-模型在进步，哪些规则可以退休了？
+模型在进步，哪些 Skill 该杀掉了？
 
-As models improve, which rules can we retire?
+As models improve, which skills should we kill?
 
 ## 中文
 
